@@ -26,3 +26,7 @@ The website also includes a contact form with basic JavaScript validation, allow
 
 # Project Outcome
 The final outcome is a responsive and user-friendly personal portfolio website that highlights the student's profile and technical abilities while demonstrating fundamental web development and cloud deployment skills.
+
+#Future Improvements
+-Export Student data to pdf or Excel
+-Email notification
