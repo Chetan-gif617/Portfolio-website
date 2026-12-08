@@ -30,3 +30,7 @@ The final outcome is a responsive and user-friendly personal portfolio website t
 #Future Improvements
 -Export Student data to pdf or Excel
 -Email notification
+
+![image alt](https://github.com/Chetan-gif617/Portfolio-website/blob/9c1dc7a75715a672708cf53fe25e79d7c7fbb135/Screenshot%202026-11-30%20141606.png)
+![image alt](https://github.com/Chetan-gif617/Portfolio-website/blob/9c1dc7a75715a672708cf53fe25e79d7c7fbb135/Screenshot%202026-11-30%20141646.png)
+![image alt](https://github.com/Chetan-gif617/Portfolio-website/blob/9c1dc7a75715a672708cf53fe25e79d7c7fbb135/Screenshot%202026-11-30%20141710.png)
